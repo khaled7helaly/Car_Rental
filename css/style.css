@@ -1,0 +1,254 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} 
+body{
+    background-color: rgb(16, 16, 16);
+    /* height: 2500px; */
+    perspective: 700px;
+}
+main{
+    height:500px;
+    width: 100%;
+    background-image: url(../photos/h1-img-5.jpg);
+    background-size: cover;
+   
+}
+.title{
+    text-align: center;
+    color: rgb(192, 179, 118);
+    background-color: rgba(219, 166, 101, 0.078);
+    margin-top: 100px;
+}
+.contaner{
+    width:80%;
+    margin: auto;
+    padding-top:200px;
+    float: right;
+    margin-right: 100px;
+}
+.main-h3{
+    
+    color: aliceblue;
+    font-size: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 100;
+    width: 495px;
+    line-height:60px;
+    margin-left: auto;
+}
+.main-h3-3{
+    color: aliceblue;
+    font-size: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 100;
+    width: 250px;
+    margin-left: auto;
+    transition: .3s;
+}
+main input{
+    width: 200px;
+    height :60px ;
+    margin-left: auto;
+    display: block;
+    margin-top: 40px;
+    background-color: rgba(255, 235, 205, 0);
+    border: .3px dotted rgb(243, 211, 157);
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    transition: .3s;
+}
+main input:hover{
+  background-color: rgba(228, 190, 142, 0.308);
+  font-size: medium;
+  border-radius: 5px;
+  transition: .3s;
+}
+
+.contaner-2{
+    width: 90%;
+    height: 500px;
+    margin: auto;
+    margin-top: 100px;
+}
+section , .front  , .back {
+    width: 30%;
+    height: 450px;
+}
+section{
+    position: relative;
+    transform-style: preserve-3d;
+    transition: 1s;
+    float: left;
+    height:450px;
+}
+h4{
+    margin-top: 460px;
+    color: rgb(192, 179, 118);
+    text-align: center;
+   }
+   .h4-back{
+    margin-top: 60px;
+    color: rgb(192, 179, 118);
+    text-align: center;
+   }
+.front {
+    background-size: cover;
+    position: absolute;
+    z-index: 1;
+    backface-visibility: hidden;
+    width: 100%;
+}
+.back{
+   background-position: center;
+   background-repeat: no-repeat;
+   color: white;
+   position:absolute;
+   transform: rotatey(180deg);
+   width: 100%;
+   background-size: cover;
+}
+section:hover{
+    transform: rotatey(180deg);
+}
+.section-2{
+  margin: 0px 5%;
+}
+/* ////////////////////////////////////////////////// */
+.front-1 {
+    background-image: url(../photos/Main-home-vehicle-list-img-01.jpg);
+}
+.back-1{
+    background-image: url(../photos/313304463608085959290d80c9dfb7ee.jpg);
+}
+/* ///////////////////////////////////////////////// */
+.front-2{
+    background-image: url(../photos/Main-home-vehicle-list-img-02.jpg);
+}
+.back-2{
+    background-image: url(../photos/313304463608085959290d80c9dfb7ee.jpg);
+}
+/* //////////////////////////////////////////////////// */
+.front-3{
+    background-image: url(../photos/Main-home-vehicle-list-img-04.jpg);
+}
+
+.back-3{
+    background-image: url(../photos/313304463608085959290d80c9dfb7ee.jpg);
+}
+/* ////////////////////////////////////////////////////////// */
+.front-4 {
+    background-image: url(../photos/Main-home-vehicle-list-img-03.jpg);
+}
+
+/* ///////////////////////////////////////////////// */
+.front-5{
+    background-image: url(../photos/Main-home-vehicle-list-img-05.jpg);
+}
+
+/* //////////////////////////////////////////////////// */
+.front-6{
+    background-image: url(../photos/Main-home-vehicle-list-img-06.jpg);
+}
+
+/* ////////////////////////////////////////////////////////// */
+.front-7 {
+    background-image: url(../photos/8df6c78dee38fec7331a30cb6c6b8f76.jpg);
+}
+
+/* ///////////////////////////////////////////////// */
+.front-8{
+    background-image: url(../photos/d2141f0e1272732e653b545df604ec0a.jpg);
+}
+
+/* //////////////////////////////////////////////////// */
+.front-9{
+    background-image: url(../photos/d80f8f98d449a5268cf11a63c3b786dd.jpg);
+}
+
+/* ////////////////////////////////////////////////////////// */
+.card{
+    height: 100%;
+    width: 100%;
+    margin: auto;
+    padding-top: 20px;
+    text-align: center;
+    line-height: 20px;
+    background-color: rgba(0, 0, 0, 0.306);
+}
+.card h2{
+    font-size: 20px;
+    font-family: f;
+    margin-right: 240px;
+
+}
+.p-1{
+    color: darkgray;
+    margin-top: 10px;
+}
+.card p span{
+    font-size: 35px;
+    color: rgb(192, 179, 118);
+}
+
+.line{
+    height: .5px;
+    width:80%;
+    background-color: rgb(192, 179, 118);
+    display: block;
+    margin: auto;
+    margin-top: 15px;
+}
+
+.feature i{
+    margin-top :20px;
+    margin-bottom: 5px;
+    color: rgb(192, 179, 118);
+}
+.p-2 {
+    color: darkgray;
+}
+.button-list{
+    width: 100px;
+    height :30px ;
+    margin-top: 40px;
+    background-color: rgba(255, 235, 205, 0);
+    border: .3px dotted rgb(243, 211, 157);
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 14px;
+}
+.button-list:hover{
+    background-color: rgba(228, 190, 142, 0.308);
+    font-size:15px;
+    border-radius: 5px;
+    transition: .1s;
+  }
+ 
+  /* ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,, */
+   .cont-js{
+    margin: auto;
+    width: 90%;
+    background-color: rgba(184, 146, 89, 0.148);
+
+   }
+   .content{
+   color: aliceblue;
+   padding: 5px;
+   }
+   .show{
+    margin-bottom:20px;
+    margin-left: 90%;
+    height: 30px;
+    width: 100px;
+  
+   }
+   .totalprice{
+    background-color:rgb(202, 202, 202) ;
+    color: #644703;
+    margin-bottom:40px;
+    padding: 5px;
+    height:30px;
+    font-size:20px;
+   }
